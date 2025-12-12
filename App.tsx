@@ -5,6 +5,7 @@ import Home from './pages/Home';
 import Portfolio from './pages/Portfolio';
 import Services from './pages/Services';
 import Contact from './pages/Contact';
+import ImageGenerator from './pages/ImageGenerator';
 import { X } from 'lucide-react';
 import Button from './components/Button';
 import emailjs from '@emailjs/browser';
@@ -127,6 +128,7 @@ function App() {
           <Route path="/portfolio" element={<Portfolio />} />
           <Route path="/services" element={<Services />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/image-generator" element={<ImageGenerator />} />
         </Routes>
       </Layout>
       <NewsletterPopup />

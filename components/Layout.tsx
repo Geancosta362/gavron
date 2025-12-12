@@ -23,6 +23,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
     { name: "Home", path: "/" },
     { name: "Portfólio", path: "/portfolio" },
     { name: "Serviços", path: "/services" },
+    { name: "IA Generator", path: "/image-generator" },
     { name: "Contato", path: "/contact" },
   ];
 
